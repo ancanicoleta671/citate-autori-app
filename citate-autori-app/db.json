@@ -1,6 +1,48 @@
 {
   "quotes": [
-    { "id": "1", "author": "Socrates", "quote": "The only true wisdom is in knowing you know nothing." },
-    { "id": "2", "author": "Einstein", "quote": "Imagination is more important than knowledge." }
-  ]
+    {
+      "id": "1",
+      "author": "Socrates",
+      "quote": "The only true wisdom is in knowing you know nothing."
+    },
+    {
+      "id": "2",
+      "author": "Einstein",
+      "quote": "Imagination is more important than knowledge."
+    },
+    {
+      "id": "3"
+    },
+    {
+      "id": "4",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "5",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "6",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "7",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "8",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "9",
+      "author": "Marcus Aurelius",
+      "quote": "Viitorul se construieste astazi."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
