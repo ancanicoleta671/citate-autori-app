@@ -42,6 +42,36 @@
       "id": "9",
       "author": "Marcus Aurelius",
       "quote": "Viitorul se construieste astazi."
+    },
+    {
+      "id": "10",
+      "author": "A",
+      "quote": "Validarea este importantă."
+    },
+    {
+      "id": "11",
+      "author": "A",
+      "quote": "Validarea este importantă."
+    },
+    {
+      "id": "12",
+      "author": "A",
+      "quote": "Validarea este importantă."
+    },
+    {
+      "id": "13",
+      "author": "Steve Jobs",
+      "quote": "Stay hungry, stay foolish."
+    },
+    {
+      "id": "14",
+      "author": "Steve Jobs",
+      "quote": "Stay hungry, stay foolish."
+    },
+    {
+      "id": "15",
+      "author": "Steve Jobs",
+      "quote": "Stay hungry, stay foolish."
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
